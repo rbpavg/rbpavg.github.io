@@ -1,4 +1,4 @@
-import * as projects from './portafolio/projects.js';
+import * as projects from './projects.js';
 
 const divProjects = document.getElementById('projects');
 
