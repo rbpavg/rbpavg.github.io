@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech&display=swap');
+
+* { 
+    box-sizing: border-box; margin: 0; 
+}
+
+body {
+    font-family: Share Tech, monospace;
+    color: white;
+    background-color: black;
+}
+
+header {
+    margin: 100px auto 60px auto;
+    width: 100%;
+    display: flex;
+    flex-flow: column;
+    gap: 10px;
+    justify-content: center;
+}
+
+#notfunky {
+    margin: 100px auto 60px auto;
+    width: 90%;
+}
+h1 {
+    line-height: 0.9;
+    color: firebrick;
+    paint-order: stroke fill;
+    text-shadow: 0 0 15px darkred;
+    font-weight: normal;
+    width: fit-content;
+}
+
+h1:hover {
+    color: #FF5E5E;
+    text-shadow: 0 0 15px red;
+}
+
+h2 {
+    margin-top: 5px;
+}
+
+nav {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: black;
+    box-shadow: 0 2px 2px -1px darkred;
+    padding: 10px;
+}
+
+nav:hover {
+    box-shadow: 0 2px 2px -1px firebrick;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    max-width: 64rem;
+    margin: 0 auto;
+    padding: 3rem 1rem;
+}
+
+.botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.button {
+    display: inline-block;
+    padding: 8px 12px;
+    font-weight: 700;
+    text-decoration: none;
+    color: white;
+    border: 1px solid darkred;
+    border-radius: 50px;
+    box-shadow: 0 1px 5px 1px darkred;
+    transition: transform 0.15s ease;
+    background-color: black;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    border: 1px solid red;
+    box-shadow: 0 1px 5px 1px firebrick;
+}
+
+.projects {
+    width: 100%;
+    display: flex;
+    flex-flow: row wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.project {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid darkred;
+    border-radius: 2px;
+    box-shadow: 0 1px 5px 1px darkred;
+    text-align: center;
+    height: fit-content;
+}
+
+.project:hover {
+    transform: translateY(-2px);
+    border: 1px solid red;
+    box-shadow: 0 1px 5px 1px firebrick;
+}
+.project img {
+    max-width: 85%;
+    margin: 5px auto;
+}
+
+.project ul {
+    text-align: left;
+}
+
+.project a {
+    color: red;
+}
+
+.project a:hover {
+    color: #FF5E5E;
+    text-shadow: 0 0 15px red;
+}
+
+@media screen and (min-width: 555px) {
+    
+    .project {
+        width: 45%;
+    }
+    
+}
